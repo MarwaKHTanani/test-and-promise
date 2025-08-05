@@ -35,6 +35,12 @@
       "firstname": "Yahia",
       "surname": "Mystery",
       "cohort": 11
+    },
+    {
+      "id": 7,
+      "firstname": "marwa",
+      "surname": "tanani",
+      "cohort": "2025"
     }
   ],
   "hobbies": [
